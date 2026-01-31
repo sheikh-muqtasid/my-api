@@ -1,0 +1,58 @@
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 15:46:56"}
+{"level":"info","message":{"duration":"57ms","ip":"::1","method":"POST","status":401,"url":"/api/auth/login","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:47:24"}
+{"level":"info","message":{"duration":"254ms","ip":"::1","method":"POST","status":200,"url":"/api/auth/login","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:48:02"}
+{"level":"info","message":{"duration":"4ms","ip":"::1","method":"GET","status":200,"url":"/health","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:52:06"}
+{"code":"ECONNECTION","command":"CONN","level":"error","message":"Failed to send email to manager@example.com: Connection closed unexpectedly","stack":"Error: Connection closed unexpectedly\n    at SMTPConnection._onClose (D:\\document managemnt and access control\\node_modules\\nodemailer\\lib\\smtp-connection\\index.js:863:34)\n    at SMTPConnection._onSocketClose (D:\\document managemnt and access control\\node_modules\\nodemailer\\lib\\smtp-connection\\index.js:197:42)\n    at Object.onceWrapper (node:events:623:26)\n    at TLSSocket.emit (node:events:520:35)\n    at node:net:346:12\n    at Socket.done (node:_tls_wrap:649:7)\n    at Object.onceWrapper (node:events:623:26)\n    at Socket.emit (node:events:520:35)\n    at TCP.<anonymous> (node:net:346:12)","timestamp":"2026-01-28 15:54:42"}
+{"level":"info","message":{"duration":"60511ms","ip":"::1","method":"POST","status":500,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:54:42"}
+{"level":"info","message":"Password setup email sent to sheikhmuqtasid37@gmail.com","timestamp":"2026-01-28 15:55:25"}
+{"level":"info","message":{"duration":"6049ms","ip":"::1","method":"POST","status":201,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:55:25"}
+{"level":"info","message":{"duration":"2ms","ip":"::1","method":"GET","status":404,"url":"/auth/set-password?token=2162983e6cfe0dcee1eb7e5e92e654951588dceca7dbe1cfe8451dcbeb9160c5","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"},"timestamp":"2026-01-28 15:56:04"}
+{"level":"info","message":{"duration":"2ms","ip":"::1","method":"GET","status":404,"url":"/favicon.ico","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"},"timestamp":"2026-01-28 15:56:04"}
+{"level":"info","message":{"duration":"6ms","ip":"::1","method":"POST","status":400,"url":"/api/auth/set-password","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:58:16"}
+{"level":"info","message":{"duration":"197ms","ip":"::1","method":"POST","status":200,"url":"/api/auth/set-password","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:58:41"}
+{"level":"info","message":{"duration":"186ms","ip":"::1","method":"POST","status":200,"url":"/api/auth/login","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:59:14"}
+{"level":"info","message":{"duration":"6ms","ip":"::1","method":"GET","status":403,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 15:59:37"}
+{"level":"info","message":{"duration":"6ms","ip":"::1","method":"POST","status":403,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:00:27"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:03:09"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:03:37"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:04:09"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:05:02"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:05:28"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:05:44"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:08:04"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:08:07"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:08:23"}
+{"level":"info","message":{"duration":"16ms","ip":"::1","method":"POST","status":403,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:08:44"}
+{"level":"info","message":{"duration":"108ms","ip":"::1","method":"POST","status":200,"url":"/api/auth/login","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:09:10"}
+{"level":"info","message":"Password setup email sent to sheikhmuqtasid@gmail.com","timestamp":"2026-01-28 16:09:42"}
+{"level":"info","message":{"duration":"2530ms","ip":"::1","method":"POST","status":201,"url":"/api/users","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:09:42"}
+{"level":"info","message":{"duration":"1ms","ip":"::1","method":"GET","status":404,"url":"/auth/set-password?token=9cd738655a8dd1e5b51d55bff5477e5db85335c1c67f87cfb06fd28297c1ae58","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"},"timestamp":"2026-01-28 16:10:47"}
+{"level":"info","message":{"duration":"1ms","ip":"::1","method":"POST","status":404,"url":"/api/uploads","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:12:05"}
+{"level":"info","message":{"duration":"1ms","ip":"::1","method":"POST","status":404,"url":"/api/upload","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:12:10"}
+{"level":"info","message":{"duration":"4ms","ip":"::1","method":"POST","status":400,"url":"/api/documents/upload","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:13:12"}
+{"level":"info","message":{"duration":"3ms","ip":"::1","method":"POST","status":400,"url":"/api/documents/upload","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:13:19"}
+{"level":"info","message":{"duration":"3ms","ip":"::1","method":"POST","status":400,"url":"/api/documents/upload","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:13:53"}
+{"level":"info","message":{"duration":"3ms","ip":"::1","method":"POST","status":400,"url":"/api/documents/upload","userAgent":"PostmanRuntime/7.51.0"},"timestamp":"2026-01-28 16:14:10"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:15:34"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:15:53"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:16:10"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:17:54"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:17:58"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:18:20"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:18:24"}
+{"level":"info","message":"Server running on port 3000 in development mode","timestamp":"2026-01-28 16:19:48"}
+{"level":"info","message":"Password setup email sent to sheikhmuqtasid37@gmail.com","timestamp":"2026-01-28 18:02:58"}
+{"level":"info","message":"Password changed notification sent to sheikhmuqtasid37@gmail.com","timestamp":"2026-01-28 18:04:46"}
+{"level":"info","message":"Password setup email sent to sheikhmuqtasid@gmail.com","timestamp":"2026-01-28 18:08:44"}
+{"level":"info","message":"Password changed notification sent to sheikhmuqtasid@gmail.com","timestamp":"2026-01-28 18:10:05"}
+{"level":"info","message":"Password setup email sent to user@test.com","timestamp":"2026-01-28 18:14:09"}
+{"level":"info","message":"Document uploaded: 697a116c686bf8cd8f5ac9ca by user 6979e822d1abf1221c7c7a38","timestamp":"2026-01-28 18:38:52"}
+{"_message":"Document validation failed","errors":{"fileType":{"kind":"enum","message":"`jpg` is not a valid enum value for path `fileType`.","name":"ValidatorError","path":"fileType","properties":{"enumValues":["pdf","doc","docx","txt","xls","xlsx","ppt","pptx"],"message":"`jpg` is not a valid enum value for path `fileType`.","path":"fileType","type":"enum","value":"jpg"},"value":"jpg"}},"level":"error","message":"Upload error for user 6979e822d1abf1221c7c7a38: Document validation failed: fileType: `jpg` is not a valid enum value for path `fileType`.","stack":"ValidationError: Document validation failed: fileType: `jpg` is not a valid enum value for path `fileType`.\n    at Document.invalidate (D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\document.js:3221:32)\n    at D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\document.js:3014:17\n    at D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\schematype.js:1368:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:84:11)","timestamp":"2026-01-28 18:45:23"}
+{"level":"info","message":"Document uploaded: 697a1308686bf8cd8f5ac9d4 by user 6979e822d1abf1221c7c7a38","timestamp":"2026-01-28 18:45:44"}
+{"level":"info","message":"Document uploaded: 697a13fb686bf8cd8f5ac9ee by user 697a0a5aa429f2e675c3e14a","timestamp":"2026-01-28 18:49:47"}
+{"level":"info","message":"Document updated: 697a13fb686bf8cd8f5ac9ee by user 697a0a5aa429f2e675c3e14a","timestamp":"2026-01-28 18:51:31"}
+{"level":"info","message":"Document soft-deleted: 697a13fb686bf8cd8f5ac9ee by user 697a0900a429f2e675c3e12a","timestamp":"2026-01-28 18:52:27"}
+{"level":"info","message":"Password setup email sent to ar.abdurrehman611@gmail.com","timestamp":"2026-01-29 10:03:47"}
+{"level":"info","message":"Password changed notification sent to ar.abdurrehman611@gmail.com","timestamp":"2026-01-29 10:07:08"}
+{"level":"info","message":"Document uploaded: 697aef57c47d1068a010adca by user 6979e822d1abf1221c7c7a38","timestamp":"2026-01-29 10:25:43"}
+{"_message":"Document validation failed","errors":{"fileType":{"kind":"enum","message":"`jpg` is not a valid enum value for path `fileType`.","name":"ValidatorError","path":"fileType","properties":{"enumValues":["pdf","doc","docx","txt","xls","xlsx","ppt","pptx"],"message":"`jpg` is not a valid enum value for path `fileType`.","path":"fileType","type":"enum","value":"jpg"},"value":"jpg"}},"level":"error","message":"Upload error for user 6979e822d1abf1221c7c7a38: Document validation failed: fileType: `jpg` is not a valid enum value for path `fileType`.","stack":"ValidationError: Document validation failed: fileType: `jpg` is not a valid enum value for path `fileType`.\n    at Document.invalidate (D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\document.js:3221:32)\n    at D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\document.js:3014:17\n    at D:\\document managemnt and access control\\node_modules\\mongoose\\lib\\schematype.js:1368:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:84:11)","timestamp":"2026-01-29 10:27:01"}
